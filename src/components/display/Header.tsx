@@ -21,7 +21,7 @@ const Header = () => {
             ANDRIAMANANANDRO Herinjaka
           </h2>
           <p className="text-xl ">
-            Developpeur Web Front-End – <Badge>Next.js</Badge>{" "}
+            Developpeur Web Fullstack – <Badge>Express</Badge> <Badge>Next.js</Badge>{" "}
             <Badge>React</Badge> <Badge>Tailwind CSS</Badge>
           </p>
           <p className="text-sm text-neutral-500 dark:text-neutral-400">
